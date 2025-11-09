@@ -1,0 +1,17 @@
+# render.yaml
+services:
+  - type: web
+    name: vehicle-qr-app
+    env: node
+    plan: free
+    # Tells Render to operate from the 'server' directory
+    rootDir: server
+    # Build command to install dependencies and compile TypeScript to JavaScript
+    buildCommand: npm install && npm run build
+    # Start command to run the compiled backend server
+    startCommand: node dist/index.js
+    envVars:
+      - key: NODE_VERSION
+        value: 18.17.0
+      - key: TZ # Optional: Set timezone for logs
+        value: America/Los_Angeles

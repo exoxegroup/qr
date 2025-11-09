@@ -1,0 +1,8 @@
+
+{
+  "name": "Vehicle QR Verification",
+  "description": "A mobile-first web application to enroll and verify commercial vehicle registrations via QR codes. Designed for security personnel with online and offline capabilities.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
